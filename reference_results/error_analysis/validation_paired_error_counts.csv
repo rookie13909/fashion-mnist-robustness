@@ -1,0 +1,41 @@
+condition,class,n_images,baseline_correct,combined_correct,recovered,regressions
+clean,Ankle boot,1000,956,957,5,4
+clean,Bag,1000,966,963,4,7
+clean,Coat,1000,833,805,17,45
+clean,Dress,1000,889,901,23,11
+clean,Pullover,1000,846,811,15,50
+clean,Sandal,1000,972,977,7,2
+clean,Shirt,1000,723,720,47,50
+clean,Sneaker,1000,959,946,6,19
+clean,T-shirt/top,1000,829,816,22,35
+clean,Trouser,1000,983,974,0,9
+gaussian_noise,Ankle boot,1000,966,949,2,19
+gaussian_noise,Bag,1000,978,957,3,24
+gaussian_noise,Coat,1000,713,762,92,43
+gaussian_noise,Dress,1000,834,898,72,8
+gaussian_noise,Pullover,1000,612,775,177,14
+gaussian_noise,Sandal,1000,964,980,19,3
+gaussian_noise,Shirt,1000,901,744,5,162
+gaussian_noise,Sneaker,1000,903,937,46,12
+gaussian_noise,T-shirt/top,1000,593,782,208,19
+gaussian_noise,Trouser,1000,977,976,2,3
+rotation,Ankle boot,1000,951,957,15,9
+rotation,Bag,1000,960,958,6,8
+rotation,Coat,1000,792,796,48,44
+rotation,Dress,1000,834,897,70,7
+rotation,Pullover,1000,751,733,35,53
+rotation,Sandal,1000,946,958,15,3
+rotation,Shirt,1000,533,619,132,46
+rotation,Sneaker,1000,921,946,40,15
+rotation,T-shirt/top,1000,806,804,43,45
+rotation,Trouser,1000,957,965,16,8
+rotation_plus_noise,Ankle boot,1000,952,944,11,19
+rotation_plus_noise,Bag,1000,968,957,7,18
+rotation_plus_noise,Coat,1000,605,742,167,30
+rotation_plus_noise,Dress,1000,719,891,176,4
+rotation_plus_noise,Pullover,1000,427,689,269,7
+rotation_plus_noise,Sandal,1000,885,970,90,5
+rotation_plus_noise,Shirt,1000,871,677,11,205
+rotation_plus_noise,Sneaker,1000,761,927,172,6
+rotation_plus_noise,T-shirt/top,1000,423,764,358,17
+rotation_plus_noise,Trouser,1000,930,964,37,3

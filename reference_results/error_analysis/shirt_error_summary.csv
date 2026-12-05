@@ -1,0 +1,9 @@
+model,condition,true_shirt_count,correct_shirt_count,shirt_recall,shirt_precision,false_positive_shirt_count,shirt_as_tshirt_top,shirt_as_pullover,shirt_as_coat
+baseline,clean,1000,723,0.723,0.7377551020408163,257,92,79,75
+baseline,gaussian_noise,1000,901,0.901,0.47976570820021297,977,25,21,38
+baseline,rotation,1000,533,0.533,0.6226635514018691,323,140,156,127
+baseline,rotation_plus_noise,1000,871,0.871,0.3596201486374897,1551,28,22,54
+combined_augmented,clean,1000,720,0.72,0.6976744186046512,312,98,75,68
+combined_augmented,gaussian_noise,1000,744,0.744,0.6469565217391304,406,87,63,58
+combined_augmented,rotation,1000,619,0.619,0.6502100840336135,333,133,98,111
+combined_augmented,rotation_plus_noise,1000,677,0.677,0.5876736111111112,475,110,78,80

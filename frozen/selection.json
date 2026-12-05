@@ -1,0 +1,21 @@
+{
+  "baseline_model": "baseline",
+  "selected_model": "combined_augmented",
+  "maximum_clean_accuracy_drop_pp": 1.0,
+  "selection_metric": "mean_macro_f1_over_three_perturbed_validation_conditions",
+  "selection_summary": {
+    "baseline_clean_accuracy": 0.8956,
+    "selected_clean_accuracy": 0.887,
+    "baseline_mean_perturbed_macro_f1": 0.8183644009566091,
+    "selected_mean_perturbed_macro_f1": 0.8643784471537427
+  },
+  "validation_noise_std": 0.1,
+  "validation_max_rotation_degrees": 15.0,
+  "validation_perturbation_seed": 43,
+  "test_perturbation_seed": 45,
+  "files_sha256": {
+    "baseline_cnn.pt": "751760430f95ea28066fe978d53c1753c2dcdc8e0088f121d494868cd4a92c6c",
+    "combined_augmented_cnn.pt": "62280d9452c0820d8744f52e9b634128b1264613ef50ad9f652346a9d68da67a",
+    "split_indices.npz": "78446da64bee93627ac2f3fedf98b34ebda79df0c03c41e4bc1c863a78e8257b"
+  }
+}

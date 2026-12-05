@@ -1,0 +1,5 @@
+model,clean,gaussian_noise,rotation,rotation_plus_noise
+baseline,0.8956,0.8441,0.8451,0.7541
+noise_augmented,0.8893,0.8806,0.8402,0.8224
+rotation_augmented,0.8876,0.8352,0.8692,0.7893
+combined_augmented,0.887,0.876,0.8633,0.8525

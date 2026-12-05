@@ -1,0 +1,6 @@
+image_id,condition,true_label,rotation_degrees,baseline_prediction,combined_prediction,baseline_correct,combined_correct,class,example
+17,rotation_plus_noise,0,-9.105262756347656,6,0,False,True,T-shirt/top,Recovered T-shirt/top
+7677,rotation_plus_noise,6,-14.880541801452637,8,6,False,True,Shirt,Recovered Shirt
+1200,rotation_plus_noise,6,-6.6704912185668945,6,0,True,False,Shirt,Shirt regression to T-shirt/top
+623,rotation_plus_noise,6,12.103963851928711,6,2,True,False,Shirt,Shirt regression to Pullover
+3428,rotation_plus_noise,6,13.035934448242188,6,4,True,False,Shirt,Shirt regression to Coat
