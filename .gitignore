@@ -1,0 +1,8 @@
+/.venv/
+/data/
+/results/
+/reproduced_study.ipynb
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
